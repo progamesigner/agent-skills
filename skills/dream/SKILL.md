@@ -7,7 +7,7 @@ description: "Consolidate an agent's long-term memory the way sleep does: replay
 
 **Goal:** after a dream, an agent that reads only the memory's entrypoints gets a correct, current, non-contradictory picture, and nothing true has been lost.
 
-This skill defines the procedure only. How a particular memory store is addressed (paths, tools, limits) lives in an adapter under `references/`, and how one machine or owner differs lives in the profile. Neither belongs in this file.
+This skill defines the procedure only. How a particular memory store is addressed (paths, tools, limits, formats) comes from the store's own session bootstrap when it has one, and otherwise from an adapter under `references/`; how one machine or owner differs lives in the profile. None of that belongs in this file.
 
 ## Roles
 
@@ -40,7 +40,7 @@ The procedure works on these roles; the adapter says where each one lives and wh
 | report | optional note for the full report | none: the journal entry is the report |
 | local rules | extra permissions or prohibitions; they win over this file and the adapter | none |
 
-Read the adapter before Step 0. If it is missing, stop.
+Read the adapter before Step 0, then load the store bootstrap it names. For paths, limits, formats and language, the store's own rules win over this file and the adapter. If the adapter is missing, stop.
 
 **Mode.**
 
@@ -82,7 +82,7 @@ For each extracted item:
 | Text has to go | Archive it verbatim first, then remove it, and leave a link to the archive note in the source. |
 | The memory's own evidence makes a whole note obsolete | Retire it in place: mark it historical, with a first line that says why and names the successor. Do not delete or move it, so links keep resolving. Drop it from the live index or move it under a "Retired" heading. |
 | Two notes are true duplicates | Keep one canonical note with everything unique from both; replace the other's body with a redirect to it. |
-| A note is over the adapter's size limit, or a paragraph has grown past a few hundred words | Split by topic, one rule per bullet, governing rule first. The original path becomes a section index. |
+| A note is over the store's size limit, or a paragraph has grown past a few hundred words | Split by topic, one rule per bullet, governing rule first. The original path becomes a section index. |
 | Mechanical drift | Fix malformed metadata, index lines pointing at missing notes, notes missing from their index, and links whose target was renamed (only when the new target is certain). |
 
 **Archive rules.** One archive note per source note; append when it exists. Record where the text came from and when it was archived. The archive note's name must not collide with a live note's, because a same-name copy hijacks links. List each new archive note in the archive's index.
@@ -106,7 +106,7 @@ For each extracted item:
 
 ## Step 4: Report
 
-Append a journal entry with the adapter's dream title, in English (quote the owner in their own language). Sections, in this order:
+Append a journal entry with the adapter's dream title, in the store's language (quote the owner in their own language). Sections, in this order:
 
 1. **Lessons:** the 3 to 7 lessons that matter from the period, each with its journal date.
 2. **Rewritten:** one line per note written or edited: the note; what was stale or contradictory; what it says now; the basis (which note or evidence).
