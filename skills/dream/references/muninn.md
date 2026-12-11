@@ -25,6 +25,6 @@ How the dream roles map onto a [Muninn](https://github.com/progamesigner/muninn)
 
 - **Size:** keep every note at or under about 30 KB; larger writes are cut off mid-call. `MEMORY.md` ≤ 200 lines, `USER.md` ≤ 100, `RULES.md` ≤ 40 (enforced on write); report `MEMORY.md`'s line count against its cap.
 - **Read back** after every `write_memory_note` and confirm the last line arrived. A write that reports a timeout has usually completed: read back before retrying.
-- **`edit_memory_note`** cannot match a search string that contains a markdown link or a `[[wikilink]]`; anchor on plain text next to it, or rewrite the whole note. Inside its `replace_string`, `\"` is stored literally.
+- **`edit_memory_note`** cannot match a search string that contains a markdown link; anchor on plain text next to it, or rewrite the whole note. Inside its `replace_string`, `\"` is stored literally.
 - **`list_memory_notes`:** prefer `glob` (vault-root paths such as `Agents/skills/*/SKILL.md`); `path_prefix` has returned nothing for paths that exist.
 - **`rename_memory_note`** rewrites every incoming link, index lines included.
