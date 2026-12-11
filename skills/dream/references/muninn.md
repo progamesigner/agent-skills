@@ -10,7 +10,7 @@ How the dream roles map onto a [Muninn](https://github.com/progamesigner/muninn)
 | durable notes | `Agents/topics/<topic>/<fact>.md`, `Agents/projects/<name>/…`, `Agents/workspaces/<repo>/…` | `recall_memory_notes`, `read_memory_note(s)` | `edit_memory_note`, `write_memory_note(s)` |
 | feedback notes | `Agents/feedback/<name>.md` | same | same |
 | indexes | `Agents/MEMORY.md` (root), `Agents/*/INDEX.md`, each topic folder's `INDEX.md` | same | same (`MEMORY.md`: proposal only) |
-| core files | `Agents/PERSONA.md`, `RULES.md`, `USER.md`, `PROMPT.md`, `MEMORY.md`, `HEARTBEAT.md`, `AGENTS.md` | `read_memory_note` | wrapper tools only, so proposal only |
+| core files | `Agents/PERSONA.md`, `RULES.md`, `USER.md`, `PROMPT.md`, `MEMORY.md`, `HEARTBEAT.md`, `AGENTS.md` | `read_memory_note` | `edit_memory_note`, only when the local rules grant it; otherwise proposal only |
 | archive | `Agents/archives/<YYYY-MM>-cleanup/<area>/historical-<YYYY-MM>-<source-basename>.md` (default) | same | `write_memory_note(s)` |
 
 - **Default entrypoints:** `Agents/MEMORY.md` and every `INDEX.md` it links.
