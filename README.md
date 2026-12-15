@@ -20,3 +20,7 @@ Install a subset with `-s <name>[,<name>…]`. Update with `npx skills update -g
 | `taiwanize` | Traditional Chinese (Taiwan) localization and EN↔zh-TW↔JA translation. |
 
 Machine- and vault-specific settings (scope, protected notes, archive paths) belong in the caller's configuration, such as a scheduled job's prompt, not in the skills.
+
+## License
+
+Released under the [MIT License](LICENSE).
