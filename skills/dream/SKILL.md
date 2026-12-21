@@ -52,7 +52,7 @@ Read the adapter before Step 0, then load the store bootstrap it names. For path
 
 ## Step 0: Pick up the previous dream
 
-Find the latest dream entry in the journal (the adapter gives its title and any older titles) in the two weeks before the period, or the previous report note. Check each item on its *Needs owner* list against the memory and later journal entries. Resolved items drop. Open items carry over and are not proposed again as new.
+Find the latest dream entry in the journal (the adapter gives its title, the profile any older titles) in the two weeks before the period, or the previous report note. Check each item on its *Needs owner* list against the memory and later journal entries. Resolved items drop. Open items carry over and are not proposed again as new.
 
 ## Step 1: Replay
 
