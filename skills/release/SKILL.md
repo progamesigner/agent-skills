@@ -1,6 +1,6 @@
 ---
 name: release
-description: "Release a new version of a progamesigner repo: choose the version number, make the release commit, tag it, verify what was published and write the GitHub Release changelog. Use for release, publish a version, bump the version, tag, patch/minor/major, release candidate, 發版, 發布, 出版本, 打 tag, 版本號, and for questions about which version number comes next."
+description: "Release a new version of a repo: choose the version number, make the release commit, tag it, verify what was published and write the GitHub Release changelog. Use for release, publish a version, bump the version, tag, patch/minor/major, release candidate, 發版, 發布, 出版本, 打 tag, 版本號, and for questions about which version number comes next."
 ---
 
 # release
