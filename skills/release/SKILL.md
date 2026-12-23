@@ -14,6 +14,8 @@ Every rule below follows from four facts:
 3. A version number tells users what to expect from the update. It does not measure how much work went in.
 4. Publishing cannot be taken back. Do everything that can fail before pushing the tag.
 
+A repo's own release rules win over this skill. Look for them in its agent instructions, contributing guide and docs before you start.
+
 A request to release covers the release commit, the push to the default branch, the tag and the GitHub Release changelog. It does not cover merging unfinished branches or deploying a service.
 
 ## 1. Find the release type
@@ -51,7 +53,7 @@ For a stable version, take the first row that matches:
 | Patch | Expectations stay the same | Fixes, dependency updates, a small improvement to an existing feature |
 
 - In `0.x` nothing is promised yet: a breaking change bumps minor.
-- A repo's own version rules win over this table. Look in its docs, and keep an existing scheme such as a single-number `vN`.
+- Keep an existing scheme such as a single-number `vN`.
 - If the owner named a version, use it. If it contradicts the table, say so once and continue with theirs.
 - If the owner named none, list the changes since the last tag and choose. Go ahead with a patch; confirm a minor or major first.
 - A prerelease carries the number of the version it leads to: `v0.3.0-rc.1`, `v0.3.0-rc.2`, `v0.3.0`.
