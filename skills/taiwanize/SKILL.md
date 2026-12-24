@@ -99,7 +99,7 @@ description: 正體中文（臺灣）在地化與翻譯技能。當專案需要 
 
 拿到寫好的中文稿、只要抓用語時：
 
-1. 通讀全文，對照速查表與[看語意再改](#看語意再改)
+1. 通讀全文，對照速查表與[看語意再改](#看語意再改)；拿不準的詞用 Grep 查 [extra-terms](references/extra-terms.md)
 2. 確定錯的直接改
 3. 有疑慮的不動，改完後列出原詞、建議與理由
 4. 引文、專有名詞、程式碼維持原樣
@@ -133,7 +133,7 @@ description: 正體中文（臺灣）在地化與翻譯技能。當專案需要 
 
 **按領域檢查中國用語污染：**
 
-根據翻譯內容涉及的領域，主動檢查高風險詞彙。遇到不確定的詞彙時，用 Grep 搜尋 `references/linguipedia-cross-strait.md`。
+根據翻譯內容涉及的領域，主動檢查高風險詞彙。遇到不確定的詞彙時，用 Grep 搜尋 `references/linguipedia-cross-strait.md` 與 `references/extra-terms.md`（不要整份載入）。
 
 | 領域 | 污染程度 | 常見錯誤 → 正確用法 |
 | --- | --- | --- |
@@ -184,6 +184,7 @@ description: 正體中文（臺灣）在地化與翻譯技能。當專案需要 
 | --- | --- |
 | [vocabulary](references/vocabulary.md) | 臺灣用語完整對照表（名詞、動詞、句式、標點） |
 | [linguipedia-cross-strait](references/linguipedia-cross-strait.md) | 兩岸差異常見用詞精選（約 50 筆，來自中華語文知識庫；完整資料查原網站） |
+| [extra-terms](references/extra-terms.md) | 中國用語→臺灣用語補充詞表，依領域分類；用 Grep 查，不要整份載入 |
 | [chinese-traditional](references/chinese-traditional.md) | 繁體中文語言特性：量詞、成語、臺港澳差異、翻譯策略 |
 | [english](references/english.md) | 英文語言特性：句式、正式度、慣用語、翻譯策略 |
 | [japanese](references/japanese.md) | 日文語言特性：敬語五階、語尾、助詞、翻譯策略 |
