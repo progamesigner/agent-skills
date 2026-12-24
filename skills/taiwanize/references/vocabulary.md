@@ -11,7 +11,7 @@
 | hardware              | 硬體                  | 硬件                  |
 | network               | 網路                  | 網絡                  |
 | link                  | 連結                  | 鏈接 / 鏈結           |
-| data                  | 資料                  | 數據                  |
+| data                  | 資料                  | 數據（指 data 時）    |
 | database              | 資料庫                | 數據庫                |
 | server                | 伺服器                | 服務器                |
 | client                | 用戶端                | 客戶端                |
@@ -39,9 +39,12 @@
 | blog                  | 部落格                | 博客                  |
 | post                  | 貼文                  | 帖子                  |
 | account               | 帳號 / 帳戶           | 賬號 / 賬戶           |
-| support               | 支援                  | 支持                  |
+| support               | 支援                  | 支持（指格式、功能）  |
 | mobile                | 行動裝置              | 移動端                |
 | cloud computing       | 雲端運算              | 雲端計算              |
+| cache                 | 快取                  | 緩存                  |
+| export                | 匯出                  | 導出（指 export 時）  |
+| response / respond    | 回應                  | 響應（響應號召照用）  |
 | AI                    | 人工智慧              | 人工智能              |
 | machine learning      | 機器學習（同）        | 機器學習              |
 
@@ -51,12 +54,12 @@
 | -------------------- | -------------------------- | --------------------- |
 | perform              | 直接用動詞（如「執行」）   | 進行一個…的動作       |
 | based on             | 根據 / 以…為基礎           | 基於                  |
-| through / via        | 透過                       | 通過                  |
+| through / via        | 透過                       | 通過（表示手段時）    |
 | target / for         | 針對（同，但臺灣較少濫用） | 針對（濫用）          |
-| implement / achieve  | 實作（技術）/ 達成（目標） | 實現                  |
+| implement / achieve  | 實作（技術）/ 達成（目標） | 實現（指 implement）  |
 | get / obtain         | 取得                       | 獲取                  |
 | delete               | 刪除（不加「掉」）         | 刪除掉                |
-| log in               | 登入                       | 登錄                  |
+| log in               | 登入                       | 登錄（指 log in 時）  |
 | log out              | 登出                       | 註銷                  |
 | download and install | 下載並安裝                 | 下載安裝              |
 | run / execute        | 執行                       | 運行                  |
